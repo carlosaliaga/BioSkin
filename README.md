@@ -1,3 +1,8 @@
+> [!NOTE]
+> Fork of [facebookresearch/BioSkin](https://github.com/facebookresearch/BioSkin) with corrections; not an official Meta release.
+> Changes: corrected decoder input order (melanin type ratio / oxygenation), corrected hemispherical Fresnel integral,
+> and the ISSA inverse-fit analysis in [`analysis/issa_inverse/`](analysis/issa_inverse/).
+
 # BioSkin
 
 <img src=figures/teaser2.jpg>
